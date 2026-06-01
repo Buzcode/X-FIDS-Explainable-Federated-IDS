@@ -1,5 +1,7 @@
 import flwr as fl
 
+import utils.transport
+import utils.session
 # Define modern strategy
 strategy = fl.server.strategy.FedAvg(
     min_fit_clients=2,      # Start training as soon as 2 clients connect
